@@ -1,4 +1,4 @@
-#set document(author: "Kevin Kulot", title: "Curriculum Vitae", keywords: ())
+#set document(author: "Kevin Kulot", title: "Curriculum Vitae", keywords: (), description: none)
 #set page(numbering: "1 / 1")
 #set text(font: "New Computer Modern Sans", 10pt)
 #set par(justify: true)
@@ -43,7 +43,7 @@
     _Master of Science in Computer Science_\
     #set text(.8em)
     - "On Safe Interfaces for Single-Source Heterogeneous Computing in Rust"
-    - Graduated with an average grade of ??? and a thesis grade of ???.
+    - Graduated with an average grade of _TBD_ and a thesis grade of _TBD_. // TODO: update once the grades are finalized!
   ],
 )
 
@@ -118,7 +118,7 @@
 == Projects
 
 #pad(left: 2em)[
-  - #link("https://github.com/xkevio/kba")[*κba (Game Boy Advance Emulation)*]: Game Boy Advance emulator with an SDL3-based GUI and CLI interface. Features an ARM7TDMI interpreter and experimental JIT compiler, a fully working PPU emulation, and compile-time opcode LUTs. Runs games & homebrew at full speed, passing known CPU test ROMs as well as complex graphical demos.
+  - #link("https://github.com/xkevio/kba")[*κba (Game Boy Advance Emulation)*]: Game Boy Advance emulator with an SDL3-based GUI and CLI interface, written in Rust. Features an ARM7TDMI interpreter and experimental JIT compiler, a fully working PPU emulation, and compile-time opcode LUTs. Runs games & homebrew at full speed, passing known CPU test ROMs as well as complex graphical demos.
 
   - #link("https://github.com/xkevio/kevboy")[*kevboy (Game Boy Color Emulation)*]: A Game Boy and Game Boy Color emulator written in Rust, using egui for an immediate mode GUI and WASM-based browser version. Features a full UI with advanced options such as color palette selection, frame blending, scale modes, control & sound configuration, and state saving.
 
