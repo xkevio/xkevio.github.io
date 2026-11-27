@@ -489,6 +489,10 @@ hr {
   border: none;
 }
 
+.sidebar table img {
+  margin: 0;
+}
+
 @media (max-width: 1119px) {
   main {
     display: block;
