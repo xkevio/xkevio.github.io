@@ -493,6 +493,10 @@ hr {
   margin: 0;
 }
 
+details pre {
+  margin-top: 10px;
+}
+
 @media (max-width: 1119px) {
   main {
     display: block;

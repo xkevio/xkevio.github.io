@@ -68,10 +68,6 @@ Submitted to the Typst Universe as to make it available within the Typst package
 
   #bibliography("refs.bib", style: "apa")
   ```
-  #image(
-    "../assets/apa-dark.svg",
-    alt: "An example usage of retrofit: A code block showing the API and the rendered result.",
-  )
 ]
 
 More precisely, `retrofit` queries for all instances of a citation in the document, collects the page(s) it is on and formats them according to the specified function with `link` elements to the cite-location. Available on #link("https://typst.app/universe/package/retrofit")[Typst Universe] or #link("https://github.com/xkevio/retrofit")[GitHub].
