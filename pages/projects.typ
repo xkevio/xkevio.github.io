@@ -56,8 +56,20 @@ Submitted to the Typst Universe as to make it available within the Typst package
 
 #html.details[
   #html.summary[Click here for a usage example!]
+  ```typ
+  #import "@preview/retrofit:0.3.0": backrefs
+
+  // When reading in a relative path string to a bibliography file, a special
+  // `read` function has to be provided, see the manual for details.
+  #show: backrefs.with(
+    format: links => text(gray)[(Cited on p. #links.join(", ", last: " and "))],
+    read: path => read(path),
+  )
+
+  #bibliography("refs.bib", style: "apa")
+  ```
   #image(
-    "../assets/retrofit.png",
+    "../assets/apa-dark.svg",
     alt: "An example usage of retrofit: A code block showing the API and the rendered result.",
   )
 ]

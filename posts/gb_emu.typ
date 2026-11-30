@@ -1,10 +1,16 @@
+#import "../lib.typ": time
+
+#let publication-date = datetime(year: 2023, month: 3, day: 20)
+
 #metadata((
   "title": "Game Boy (DMG-01) Emulation",
-  "date": datetime(year: 2023, month: 3, day: 20),
+  "date": publication-date,
   "description": "It’s been a few months but my Game Boy emulator is all but finished – or at least ready to be published. Now, for people following me on GitHub it has been available the entire time but now I am at a point where most major features are implemented, plus a few extras, and the UI is presentable!",
 ))<gb_emu.typ_meta>
 
 = Game Boy (DMG-01) Emulation
+
+#time(publication-date)
 
 It’s been a few months but my Game Boy emulator is all but finished -- or at least ready to be published. Now, for people following me on GitHub it has been available the entire time but now I am at a point where most major features are implemented, plus a few extras, and the UI is presentable!
 

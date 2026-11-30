@@ -1,10 +1,16 @@
+#import "../lib.typ": time
+
+#let publication-date = datetime(year: 2025, month: 6, day: 7)
+
 #metadata((
   "title": "Game Boy Advance Emulation",
-  "date": datetime(year: 2025, month: 6, day: 7),
+  "date": publication-date,
   "description": "I am still very much into developing emulators (with some downtime here and there) and even worked on a new for one for the Game Boy Advance, partially also for my bachelor's thesis. This introduced me to a little bit of Just-in-Time compilation.",
 ))<gba_emu.typ_meta>
 
 = Game Boy Advance Emulation
+
+#time(publication-date)
 
 I am still very much into developing emulators (with some downtime here and there) and even worked on a new one for the Game Boy Advance, partially also for my bachelor’s thesis. This introduced me to a little bit of Just-in-Time compilation via `cranelift` – which was both a great source of frustration but also fun and learning. The JIT part of my GBA emulator is far from finished, and I should really get back to it as I don’t know anyone who has used `cranelift` for emulation yet, but at the very least the general interpreter is done and many games work, even those using Mode 7!
 
