@@ -79,7 +79,7 @@
 
             #divider()
 
-            Hey, my name is Kevin! I am a computer science master’s student at Otto-von-Guericke University Magdeburg.
+            Hey, my name is Kevin! I am a hobby emulator developer & software engineer.
 
             I quite enjoy systems programming (compilers & emulation), computer graphics and typesetting – my languages of choice are Rust, C++ and Typst.
 
