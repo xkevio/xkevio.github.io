@@ -10,9 +10,9 @@
 #show link: set text(luma(50))
 
 #align(center)[
-  = Kevin Axel Kulot
+  = Kevin Axel Kulot, M.Sc.
 
-  *Master's Student / Software Developer*
+  *Emulator Developer / Software Engineer*
 
   Magdeburg, Germany
 
@@ -27,7 +27,7 @@
 == Professional Summary
 
 #pad(left: 2em)[
-  I am a hobby emulator developer & computer science master’s student at Otto-von-Guericke University Magdeburg.
+  I am a hobby emulator developer with computer science master’s degree from Otto-von-Guericke University Magdeburg.
   I enjoy systems programming (compilers & emulation), computer graphics, general purpose GPU programming and typesetting – my languages of choice are Rust, C++ and Typst.
 ]
 
@@ -43,7 +43,7 @@
     _Master of Science in Computer Science_\
     #set text(.8em)
     - "On Safe Interfaces for Single-Source Heterogeneous Computing in Rust"
-    - Graduated with an average grade of _TBD_ and a thesis grade of _TBD_. // TODO: update once the grades are finalized!
+    - Graduated with an average grade of 1.3 (GPA $approx$ 3.7) and a thesis grade of 1.0 (GPA $approx$ 4.0).
   ],
 )
 
