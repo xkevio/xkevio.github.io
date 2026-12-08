@@ -75,7 +75,7 @@
 
             = Kevin K. (kevio)
 
-            _Software Engineer & Master's Student_
+            _Emulator Developer & Software Engineer_
 
             #divider()
 
