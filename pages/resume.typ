@@ -27,7 +27,7 @@
 == Professional Summary
 
 #pad(left: 2em)[
-  I am a hobby emulator developer with computer science master’s degree from Otto-von-Guericke University Magdeburg.
+  I am a hobby emulator developer with a computer science master’s degree from Otto-von-Guericke University Magdeburg.
   I enjoy systems programming (compilers & emulation), computer graphics, general purpose GPU programming and typesetting – my languages of choice are Rust, C++ and Typst.
 ]
 

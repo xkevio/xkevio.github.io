@@ -1,6 +1,6 @@
 = About me
 
-Hey, my name is Kevin! I am a hobby emulator developer & computer science master’s student at Otto-von-Guericke University Magdeburg.
+Hey, my name is Kevin! I am a hobby emulator developer & software engineer with a computer science master’s degree from Otto-von-Guericke University Magdeburg.
 
 I quite enjoy systems programming (compilers & emulation), computer graphics and typesetting – my languages of choice are Rust, C++ and Typst. Besides that, I regularly contribute to open-source projects by developing and maintaining packages for the Typst ecosystem or improving GPU offloading capabilities in the Rust compiler.
 
