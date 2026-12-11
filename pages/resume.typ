@@ -9,6 +9,8 @@
 #show heading.where(level: 2): set block(stroke: (bottom: 1pt), width: 100%, inset: (y: 0.65em))
 #show link: set text(luma(50))
 
+#let gpa(grade) = if sys.inputs.at("gpa", default: "true") == "true" [ (GPA $approx$ #grade)]
+
 #align(center)[
   = Kevin Axel Kulot, M.Sc.
 
@@ -43,7 +45,7 @@
     _Master of Science in Computer Science_\
     #set text(.8em)
     - "On Safe Interfaces for Single-Source Heterogeneous Computing in Rust"
-    - Graduated with an average grade of 1.3 (GPA $approx$ 3.7) and a thesis grade of 1.0 (GPA $approx$ 4.0).
+    - Graduated with an average grade of 1.3 #gpa("3.7") and a thesis grade of 1.0#gpa("4.0").
   ],
 )
 
@@ -57,7 +59,7 @@
     _Bachelor of Science in Computational Visualistics_\
     #set text(.8em)
     - "Performance Analysis of LLVM and Cranelift Codegen for Just-in-Time Compilation in Emulation"
-    - Graduated with an average grade of 1.8 (GPA $approx$ 3.2) and a thesis grade of 1.2 (GPA $approx$ 3.8).
+    - Graduated with an average grade of 1.8 #gpa("3.2") and a thesis grade of 1.2#gpa("3.8").
   ],
 )
 
