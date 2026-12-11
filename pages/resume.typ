@@ -118,9 +118,11 @@
 == Projects
 
 #pad(left: 2em)[
-  - #link("https://github.com/xkevio/kba")[*κba (Game Boy Advance Emulation)*]: Game Boy Advance emulator with an SDL3-based GUI and CLI interface, written in Rust. Features an ARM7TDMI interpreter and experimental JIT compiler, a fully working PPU emulation, and compile-time opcode LUTs. Runs games & homebrew at full speed, passing known CPU test ROMs as well as complex graphical demos.
+  - #link("https://github.com/xkevio/kevstation")[*kevstation (PSX Emulation)*]: PlayStation emulation (work in progress) using modern C++23 features such as modules, `import std`, and RAII containers instead of manual allocation. 
 
-  - #link("https://github.com/xkevio/kevboy")[*kevboy (Game Boy Color Emulation)*]: A Game Boy and Game Boy Color emulator written in Rust, using egui for an immediate mode GUI and WASM-based browser version. Features a full UI with advanced options such as color palette selection, frame blending, scale modes, control & sound configuration, and state saving.
+  - #link("https://github.com/xkevio/kba")[*κba (Game Boy Advance Emulation)*]: A Game Boy Advance emulator with an SDL3-based GUI and CLI interface, written in Rust. Features an ARM7TDMI interpreter and experimental JIT compiler, a fully working PPU emulation, and compile-time opcode LUTs. Runs games & homebrew at full speed, passing known CPU test ROMs as well as complex graphical demos.
+
+  - #link("https://github.com/xkevio/kevboy")[*kevboy (Game Boy Color Emulation)*]: A Game Boy and Game Boy Color emulator written in Rust, using egui for an immediate mode GUI and WASM-based browser version. Features a full UI with advanced options such as color palette selection, frame blending, scale modes, control & sound configuration, and state saving. Passes test suites for CPU instructions, PPU behavior as well as timer accuracy. A CI/CD workflow handles the compilation and deployment of pre-built release binaries.
 
   - #link("https://github.com/parcio/templates")[*parcio-thesis / parcio-slides (Typst Templates)*]: ParCIO#footnote[Parallel Computing and I/O working group at OVGU Magdeburg]-inspired thesis & slides template made with Typst. Officially endorsed by the head of the working group and incorporated as a valid alternative; since used in numerous theses instead of the LaTeX variants.
 
