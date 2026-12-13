@@ -120,13 +120,25 @@
 == Projects
 
 #pad(left: 2em)[
-  - #link("https://github.com/xkevio/kevstation")[*kevstation (PSX Emulation)*]: PlayStation emulation (work in progress) using modern C++23 features such as modules, `import std`, and RAII containers instead of manual allocation. 
+  - #link("https://github.com/xkevio/kevstation")[*kevstation (PSX Emulation)*]: PlayStation emulation (work in progress) using modern C++23 features such as modules, `import std`, and RAII containers instead of manual allocation.
 
-  - #link("https://github.com/xkevio/kba")[*κba (Game Boy Advance Emulation)*]: A Game Boy Advance emulator with an SDL3-based GUI and CLI interface, written in Rust. Features an ARM7TDMI interpreter and experimental JIT compiler, a fully working PPU emulation, and compile-time opcode LUTs. Runs games & homebrew at full speed, passing known CPU test ROMs as well as complex graphical demos.
+  - #link("https://github.com/xkevio/kba")[*κba (Game Boy Advance Emulation)*]:
+    - A Game Boy Advance emulator with an SDL3-based GUI and CLI interface, written in Rust.
+    - Features an ARM7TDMI interpreter with compile-time opcode LUTs and an experimental JIT compiler using the `cranelift` code-generation backend.
+    - Features a fully working PPU emulation with background modes, affine sprite transformations, and layer effects such as mosaic, color blending or windowing.
+    - Runs software at full speed, passing known CPU test ROMs as well as complex graphical demos.
 
-  - #link("https://github.com/xkevio/kevboy")[*kevboy (Game Boy Color Emulation)*]: A Game Boy and Game Boy Color emulator written in Rust, using egui for an immediate mode GUI and WASM-based browser version. Features a full UI with advanced options such as color palette selection, frame blending, scale modes, control & sound configuration, and state saving. Passes test suites for CPU instructions, PPU behavior as well as timer accuracy. A CI/CD workflow handles the compilation and deployment of pre-built release binaries.
+  - #link("https://github.com/xkevio/kevboy")[*kevboy (Game Boy Color Emulation)*]:
+    - A Game Boy and Game Boy Color emulator written in Rust, using `egui` for an immediate mode GUI.
+    - Features a full UI with advanced options such as color palette selection, frame blending, scale modes, control & sound configuration, and state saving (also as a WASM-based browser version).
+    - Passes test suites for CPU instructions, PPU behavior as well as timer accuracy.
+    - A CI/CD workflow handles the compilation and deployment of pre-built release binaries.
 
-  - #link("https://github.com/parcio/templates")[*parcio-thesis / parcio-slides (Typst Templates)*]: ParCIO#footnote[Parallel Computing and I/O working group at OVGU Magdeburg]-inspired thesis & slides template made with Typst. Officially endorsed by the head of the working group and incorporated as a valid alternative; since used in numerous theses instead of the LaTeX variants.
+  - #link("https://github.com/parcio/templates")[*parcio-thesis / parcio-slides (Typst Templates)*]:
+    - ParCIO#footnote[Parallel Computing and I/O working group at OVGU Magdeburg]-inspired thesis & slides template made with Typst.
+    - Officially endorsed by the head of the working group and incorporated as a valid alternative; since used in numerous theses instead of the LaTeX variants.
 
-  - #link("https://typst.app/universe/package/retrofit")[*retrofit (Custom Backreferences for Typst Bibliographies)*]: retrofit adds back-references, i.e., references to each page a citation was used, for all bibliography entries in a Typst document. Consists of a Rust-based plugin compiled to WASM which is then loaded by the corresponding Typst package. The plugin hooks into internal rendering code and constructs a sorted bibliography copy for correct assignment of back-references.
+  - #link("https://typst.app/universe/package/retrofit")[*retrofit (Custom Backreferences for Typst Bibliographies)*]:
+    - retrofit adds back-references, i.e., references to each page a citation was used, for all bibliography entries in a Typst document; utilizing the built-in plugin system.
+    - Features a Rust-based plugin compiled to WASM which is then loaded by the corresponding Typst package, hooking into internal rendering code to construct a sorted bibliography copy for correct assignment of back-references.
 ]
